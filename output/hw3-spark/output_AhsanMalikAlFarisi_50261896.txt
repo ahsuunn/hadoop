@@ -4,7 +4,13 @@ To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLeve
 Spark context Web UI available at http://omarchy:4040
 Spark context available as 'sc' (master = local[8], app id = local-1796549145888).
 Spark session available as 'spark'.
-[Stage 0:>                                                          (0 + 4) / 5][Stage 0:===============================================>           (4 + 1) / 5]                                                                                Apache Spark Wordcount Completes!!!
+
+[Stage 0:>                                                          (0 + 4) / 5]
+
+[Stage 0:===============================================>           (4 + 1) / 5]
+
+                                                                                
+Apache Spark Wordcount Completes!!!
 Welcome to
       ____              __
      / __/__  ___ _____/ /__
