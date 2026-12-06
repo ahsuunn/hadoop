@@ -1,0 +1,26 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/06 18:25:45 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Spark context Web UI available at http://omarchy:4040
+Spark context available as 'sc' (master = local[8], app id = local-1796549145888).
+Spark session available as 'spark'.
+[Stage 0:>                                                          (0 + 4) / 5][Stage 0:===============================================>           (4 + 1) / 5]                                                                                Apache Spark Wordcount Completes!!!
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 3.5.10
+      /_/
+         
+Using Scala version 2.12.18 (OpenJDK 64-Bit Server VM, Java 17.0.21.1)
+Type in expressions to have them evaluated.
+Type :help for more information.
+
+scala> :quit
+Found 6 items
+-rw-r--r--   1 malik supergroup          0 2026-12-06 18:25 /user/malik/wordcount/output_spark/_SUCCESS
+-rw-r--r--   1 malik supergroup      32479 2026-12-06 18:25 /user/malik/wordcount/output_spark/part-00000
+-rw-r--r--   1 malik supergroup      32281 2026-12-06 18:25 /user/malik/wordcount/output_spark/part-00001
+-rw-r--r--   1 malik supergroup      32186 2026-12-06 18:25 /user/malik/wordcount/output_spark/part-00002
+-rw-r--r--   1 malik supergroup      32077 2026-12-06 18:25 /user/malik/wordcount/output_spark/part-00003
+-rw-r--r--   1 malik supergroup      32236 2026-12-06 18:25 /user/malik/wordcount/output_spark/part-00004
